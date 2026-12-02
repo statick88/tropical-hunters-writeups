@@ -1,23 +1,23 @@
-# Tropical Hunters — Writeups
+# Tropical Hunters — Soluciones
 
-Solving log for **Tropical Hunters**, a Costa Rican CTF (author: `nightwing`).
+Registro de resoluciones de **Tropical Hunters**, una CTF costarricense (autora: `nightwing`).
 
-Each challenge lives in its own directory with the original statement, the raw
-input files, and a writeup explaining how the flag was actually derived.
+Cada reto vive en su propio directorio con el enunciado original, los archivos
+de entrada y un writeup que explica cómo se derivó la flag.
 
-## Layout
+## Estructura
 
 ```
 NN-<slug>/
-  reto.md        original challenge statement (Spanish, verbatim)
-  <inputs>       raw challenge files, unmodified
-  writeup.md     reasoning, commands and the derivation of the flag
+  reto.md        enunciado original del reto (tal cual, en español)
+  <inputs>       archivos de entrada, sin modificar
+  writeup.md      razonamiento, comandos y derivación de la flag
 ```
 
-## Index
+## Índice
 
-| # | Challenge | Category | Points | Flag | Piece |
-|---|-----------|----------|--------|------|-------|
+| # | Reto | Categoría | Puntos | Flag | Pieza |
+|---|------|-----------|--------|------|-------|
 | 01 | Tu aguinaldo está retenido | misc | 50 | `TH{los_enlaces_cortos_tambien_mienten_30}` | Pieza 01/24 — Santa |
 
-> Pieces are collected for the final puzzle on December 24th. Keep them.
+> Las piezas se guardan para el rompecabezas final del 24 de diciembre. Guárdalas.
