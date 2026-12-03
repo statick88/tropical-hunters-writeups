@@ -18,6 +18,10 @@ NN-<slug>/
 edulab-NN-<slug>/
   ...             retos del laboratorio paralelo EduLab (no son días del
                   calendario y no entregan pieza)
+
+web-NN-<slug>/
+  ...             otros retos web del CTFd que no son días ni EduLab
+                  (NN = ID CTFd; no entregan pieza)
 ```
 
 ## Índice
@@ -31,10 +35,12 @@ edulab-NN-<slug>/
 | edulab-02 | EduLab — Ascenso a administrador | web | 100 | `TH{jwt_s1n_f1rma_alumno_es_admin}` | — |
 | edulab-03 | EduLab — La reseña del profesor | web | 100 | `TH{stored_xss_c0ntexto_del_profesor}` | — |
 | edulab-04 | EduLab — El archivo oculto | web | 100 | `TH{path_tr4versal_solucionario_filtrado}` | — |
+| web-02 | Pulpería Doña Ana | web | 200 | `TH{fiado_hasta_el_viernes_12}` | — |
 
 > Las piezas (01–24) se guardan para el rompecabezas final del 24 de diciembre.
 > Los números 01–24 están reservados para los días del calendario; los retos
-> EduLab son un laboratorio paralelo y usan prefijo `edulab-`.
+> EduLab son un laboratorio paralelo y usan prefijo `edulab-`, y los demás retos
+> web sin pieza usan prefijo `web-` con su ID CTFd.
 
 ## Ejecutar los solve
 
@@ -44,10 +50,12 @@ python3 edulab-01-las-notas-de-manuel/solve.py
 python3 edulab-02-ascenso-a-administrador/solve.py
 python3 edulab-03-la-resena-del-profesor/solve.py  # [intentos] [segundos]; espera la visita del profesor
 python3 edulab-04-el-archivo-oculto/solve.py
+python3 web-02-pulperia-dona-ana/solve.py
 ```
 
 Scripts autocontenidos (solo stdlib): los de EduLab golpean su objetivo en vivo
-con `urllib`, el de la juguetería decodifica la captura HAR sin red. Imprimen
+con `urllib`, el de la juguetería decodifica la captura HAR sin red, y el de
+Doña Ana hace extracción booleana cegada en vivo contra `:9012`. Imprimen
 la flag y salen con código 0.
 
 ## Convenciones
