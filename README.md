@@ -30,6 +30,7 @@ edulab-NN-<slug>/
 | edulab-01 | EduLab — Las notas de Manuel | web | 100 | `TH{idor_n0tas_privadas_de_manuel}` | — |
 | edulab-02 | EduLab — Ascenso a administrador | web | 100 | `TH{jwt_s1n_f1rma_alumno_es_admin}` | — |
 | edulab-03 | EduLab — La reseña del profesor | web | 100 | `TH{stored_xss_c0ntexto_del_profesor}` | — |
+| edulab-04 | EduLab — El archivo oculto | web | 100 | `TH{path_tr4versal_solucionario_filtrado}` | — |
 
 > Las piezas (01–24) se guardan para el rompecabezas final del 24 de diciembre.
 > Los números 01–24 están reservados para los días del calendario; los retos
@@ -42,6 +43,7 @@ python3 03-la-jugueteria-clonada/solve.py   # lee ~/Downloads/visita_tienda.har 
 python3 edulab-01-las-notas-de-manuel/solve.py
 python3 edulab-02-ascenso-a-administrador/solve.py
 python3 edulab-03-la-resena-del-profesor/solve.py  # [intentos] [segundos]; espera la visita del profesor
+python3 edulab-04-el-archivo-oculto/solve.py
 ```
 
 Scripts autocontenidos (solo stdlib): los de EduLab golpean su objetivo en vivo
