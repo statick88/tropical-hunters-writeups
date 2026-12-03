@@ -36,6 +36,7 @@ web-NN-<slug>/
 | edulab-03 | EduLab — La reseña del profesor | web | 100 | `TH{stored_xss_c0ntexto_del_profesor}` | — |
 | edulab-04 | EduLab — El archivo oculto | web | 100 | `TH{path_tr4versal_solucionario_filtrado}` | — |
 | web-02 | Pulpería Doña Ana | web | 200 | `TH{fiado_hasta_el_viernes_12}` | — |
+| web-40 | Carné de Socio | web | 200 | `TH{bienvenida_dona_chepa_23}` | — |
 
 > Las piezas (01–24) se guardan para el rompecabezas final del 24 de diciembre.
 > Los números 01–24 están reservados para los días del calendario; los retos
@@ -51,6 +52,7 @@ python3 edulab-02-ascenso-a-administrador/solve.py
 python3 edulab-03-la-resena-del-profesor/solve.py  # [intentos] [segundos]; espera la visita del profesor
 python3 edulab-04-el-archivo-oculto/solve.py
 python3 web-02-pulperia-dona-ana/solve.py
+python3 web-40-carne-de-socio/solve.py
 ```
 
 Scripts autocontenidos (solo stdlib): los de EduLab golpean su objetivo en vivo
