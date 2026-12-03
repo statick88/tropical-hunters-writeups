@@ -1,2 +1,13 @@
-.DS_Store
+# Local session state — never commit
 .env
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Scratch output
+*.out

@@ -3,7 +3,8 @@
 Registro de resoluciones de **Tropical Hunters**, una CTF costarricense (autora: `nightwing`).
 
 Cada reto vive en su propio directorio con el enunciado original, los archivos
-de entrada y un writeup que explica cómo se derivó la flag.
+de entrada, un writeup que explica cómo se derivó la flag y un script
+reproducible.
 
 ## Estructura
 
@@ -12,6 +13,11 @@ NN-<slug>/
   reto<N>.md    enunciado original del reto (tal cual, en español)
   <inputs>       archivos de entrada, sin modificar
   writeup.md      razonamiento, comandos y derivación de la flag
+  solve.py        script que reproduce la flag (stdlib, sin dependencias)
+
+edulab-NN-<slug>/
+  ...             retos del laboratorio paralelo EduLab (no son días del
+                  calendario y no entregan pieza)
 ```
 
 ## Índice
@@ -20,5 +26,30 @@ NN-<slug>/
 |---|------|-----------|--------|------|-------|
 | 01 | Tu aguinaldo está retenido | misc | 50 | `TH{los_enlaces_cortos_tambien_mienten_30}` | Pieza 01/24 — Santa |
 | 02 | Una carta de Santa… con faltas | forensics | 50 | `TH{santa_no_escribe_con_i_mayuscula_46}` | Pieza 02/24 — regresó |
+| 03 | La juguetería clonada | web | 100 | `TH{la_tienda_clonada_robaba_tarjetas_49}` | Pieza 03/24 — a |
+| edulab-01 | EduLab — Las notas de Manuel | web | 100 | `TH{idor_n0tas_privadas_de_manuel}` | — |
+| edulab-02 | EduLab — Ascenso a administrador | web | 100 | `TH{jwt_s1n_f1rma_alumno_es_admin}` | — |
 
-> Las piezas se guardan para el rompecabezas final del 24 de diciembre. Guárdalas.
+> Las piezas (01–24) se guardan para el rompecabezas final del 24 de diciembre.
+> Los números 01–24 están reservados para los días del calendario; los retos
+> EduLab son un laboratorio paralelo y usan prefijo `edulab-`.
+
+## Ejecutar los solve
+
+```sh
+python3 03-la-jugueteria-clonada/solve.py   # lee ~/Downloads/visita_tienda.har (ruta sobreescribible)
+python3 edulab-01-las-notas-de-manuel/solve.py
+python3 edulab-02-ascenso-a-administrador/solve.py
+```
+
+Scripts autocontenidos (solo stdlib): los de EduLab golpean su objetivo en vivo
+con `urllib`, el de la juguetería decodifica la captura HAR sin red. Imprimen
+la flag y salen con código 0.
+
+## Convenciones
+
+- Las flags quedan registradas en el writeup después de resolver; los scripts
+  las obtienen en vivo.
+- Las instancias compartidas se reinician periódicamente, así que IDs y datos
+  pueden cambiar entre ejecuciones.
+- No se guardan credenciales más allá de las publicadas en el enunciado.
