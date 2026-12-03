@@ -65,14 +65,14 @@ bytes.fromhex(body).decode()[::-1]
 ## Reproducción
 
 ```sh
-python3 reto3/solve.py            # usa ~/Downloads/visita_tienda.har
-python3 reto3/solve.py ruta/al/archivo.har
+python3 03-la-jugueteria-clonada/solve.py            # usa ~/Downloads/visita_tienda.har
+python3 03-la-jugueteria-clonada/solve.py ruta/al/archivo.har
 ```
 
 `solve.py` localiza el POST al host exfiltrador, decodifica hex + inversión,
 parsea el JSON e imprime `kit` (la flag). Sale con código 0.
 
-## Root cause
+## Causa raíz
 
 El script de checkout (`checkout.min.js`) incluye un beacon que reenvía el
 payload completo de la tarjeta a un tercero por HTTP plano. Detección: revisar
