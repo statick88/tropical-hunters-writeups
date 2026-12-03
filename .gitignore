@@ -1,0 +1,17 @@
+# Local session state — never commit
+.env
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Scratch output
+*.out
+*.txt
+!requirements.txt
+/1/
+/fallo.txt
