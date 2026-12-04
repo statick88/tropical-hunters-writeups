@@ -36,6 +36,7 @@ web-NN-<slug>/
 | edulab-03 | EduLab — La reseña del profesor | web | 100 | `TH{stored_xss_c0ntexto_del_profesor}` | — |
 | edulab-04 | EduLab — El archivo oculto | web | 100 | `TH{path_tr4versal_solucionario_filtrado}` | — |
 | web-02 | Pulpería Doña Ana | web | 200 | `TH{fiado_hasta_el_viernes_12}` | — |
+| web-03 | Respaldo Olvidado | web | 200 | `TH{cupon_maestro_de_la_cosecha_34}` | — |
 | web-40 | Carné de Socio | web | 200 | `TH{bienvenida_dona_chepa_23}` | — |
 
 > Las piezas (01–24) se guardan para el rompecabezas final del 24 de diciembre.
@@ -52,12 +53,15 @@ python3 edulab-02-ascenso-a-administrador/solve.py
 python3 edulab-03-la-resena-del-profesor/solve.py  # [intentos] [segundos]; espera la visita del profesor
 python3 edulab-04-el-archivo-oculto/solve.py
 python3 web-02-pulperia-dona-ana/solve.py
+python3 web-03-respaldo-olvidado/solve.py
 python3 web-40-carne-de-socio/solve.py
 ```
 
 Scripts autocontenidos (solo stdlib): los de EduLab golpean su objetivo en vivo
-con `urllib`, el de la juguetería decodifica la captura HAR sin red, y el de
-Doña Ana hace extracción booleana cegada en vivo contra `:9012`. Imprimen
+con `urllib`, el de la juguetería decodifica la captura HAR sin red, el de
+Doña Ana hace extracción booleana cegada en vivo contra `:9012`, y el de
+Respaldo Olvidado usa sockets crudos contra `:9014` (con `urllib` el `%` del
+payload se re-codificaría a `%25` y el bypass dejaría de funcionar). Imprimen
 la flag y salen con código 0.
 
 ## Convenciones
